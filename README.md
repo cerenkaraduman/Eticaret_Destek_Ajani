@@ -1,6 +1,6 @@
 # TeknoMarket Müşteri Destek Agent'ı
 
-**Agentic AI Bootcamp — Kapanış Projesi** · Hazırlayan: _(adınızı buraya yazın)_
+**Agentic AI Bootcamp — Kapanış Projesi** · Hazırlayan: Ceren TURNA
 
 Bir e-ticaret mağazasının müşteri destek taleplerini, gerçek mağaza verisi ve kurallarıyla çalışarak **uçtan uca çözen**, tamamen **yerel** (Ollama) çalışan bir Agentic AI uygulaması.
 
