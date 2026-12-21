@@ -1,0 +1,30 @@
+{
+  "_aciklama": "TeknoMarket örnek verisi. Tarihler, veritabanı oluşturulduğu güne göre 'kaç gün önce' olarak hesaplanır; böylece iade süresi kuralları her gün aynı sonucu verir.",
+  "customers": [
+    {"customer_id": "C-1001", "name": "Ayşe Yılmaz", "city": "İstanbul"},
+    {"customer_id": "C-1002", "name": "Mehmet Kaya", "city": "Ankara"},
+    {"customer_id": "C-1003", "name": "Zeynep Demir", "city": "İzmir"}
+  ],
+  "products": [
+    {"sku": "LAP-14", "name": "UltraBook 14 Dizüstü Bilgisayar", "category": "bilgisayar", "price": 32999.0, "stock": 4, "returnable": true},
+    {"sku": "LAP-15", "name": "ProBook 15 Dizüstü Bilgisayar", "category": "bilgisayar", "price": 41999.0, "stock": 0, "returnable": true},
+    {"sku": "LAP-13", "name": "AirLite 13 Dizüstü Bilgisayar", "category": "bilgisayar", "price": 27499.0, "stock": 6, "returnable": true},
+    {"sku": "MOU-01", "name": "Kablosuz Mouse M1", "category": "aksesuar", "price": 649.0, "stock": 0, "returnable": true},
+    {"sku": "MOU-02", "name": "Ergonomik Mouse M2", "category": "aksesuar", "price": 899.0, "stock": 12, "returnable": true},
+    {"sku": "KEY-01", "name": "Mekanik Klavye K7", "category": "aksesuar", "price": 1899.0, "stock": 3, "returnable": true},
+    {"sku": "EAR-01", "name": "Kulak İçi Kulaklık E3", "category": "kulaklik", "price": 1299.0, "stock": 9, "returnable": false},
+    {"sku": "HDP-01", "name": "Kulak Üstü Kulaklık H5", "category": "kulaklik", "price": 2799.0, "stock": 2, "returnable": true},
+    {"sku": "MON-27", "name": "27 inç 4K Monitör", "category": "monitor", "price": 11499.0, "stock": 0, "returnable": true},
+    {"sku": "MON-24", "name": "24 inç IPS Monitör", "category": "monitor", "price": 5499.0, "stock": 7, "returnable": true}
+  ],
+  "orders": [
+    {"order_id": "ORD-1001", "customer_id": "C-1001", "sku": "LAP-14", "quantity": 1, "status": "DELIVERED", "ordered_days_ago": 9, "delivered_days_ago": 5, "carrier": "Yurtiçi Kargo", "tracking_no": "YK100200300", "opened": true},
+    {"order_id": "ORD-1002", "customer_id": "C-1001", "sku": "MOU-01", "quantity": 2, "status": "DELIVERED", "ordered_days_ago": 45, "delivered_days_ago": 40, "carrier": "Aras Kargo", "tracking_no": "AR500600700", "opened": true},
+    {"order_id": "ORD-1003", "customer_id": "C-1001", "sku": "MON-27", "quantity": 1, "status": "SHIPPED", "ordered_days_ago": 2, "delivered_days_ago": null, "carrier": "Yurtiçi Kargo", "tracking_no": "YK100200999", "opened": false},
+    {"order_id": "ORD-1004", "customer_id": "C-1001", "sku": "EAR-01", "quantity": 1, "status": "DELIVERED", "ordered_days_ago": 6, "delivered_days_ago": 3, "carrier": "Aras Kargo", "tracking_no": "AR500600888", "opened": true},
+    {"order_id": "ORD-2001", "customer_id": "C-1002", "sku": "HDP-01", "quantity": 1, "status": "DELIVERED", "ordered_days_ago": 12, "delivered_days_ago": 10, "carrier": "MNG Kargo", "tracking_no": "MN700800900", "opened": false},
+    {"order_id": "ORD-2002", "customer_id": "C-1002", "sku": "KEY-01", "quantity": 1, "status": "PREPARING", "ordered_days_ago": 1, "delivered_days_ago": null, "carrier": null, "tracking_no": null, "opened": false},
+    {"order_id": "ORD-2003", "customer_id": "C-1002", "sku": "MON-24", "quantity": 1, "status": "SHIPPED", "ordered_days_ago": 3, "delivered_days_ago": null, "carrier": "Hızlı Kargo", "tracking_no": "HZ000000500", "opened": false},
+    {"order_id": "ORD-3001", "customer_id": "C-1003", "sku": "LAP-13", "quantity": 1, "status": "CANCELLED", "ordered_days_ago": 20, "delivered_days_ago": null, "carrier": null, "tracking_no": null, "opened": false}
+  ]
+}
